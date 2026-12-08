@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-07T22:49:20.516Z",
+    "updated": "2026-12-08T21:19:44.152Z",
     "opportunityCount": 288,
     "eventCount": 42,
     "divisions": {
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-07T22:49:22.175Z",
+    "eventsSyncedAt": "2026-12-08T21:19:45.522Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,28 +9992,6 @@
   ],
   "events": [
     {
-      "id": "basketball-junior-varsity-boys-vs-lovejoy-high-school-away-2026-12-08-4-30-pm",
-      "name": "Basketball - Junior Varsity Boys vs. Lovejoy High School (Away)",
-      "description": "",
-      "date": "2026-12-08",
-      "dateEnd": "",
-      "start": "4:30 PM",
-      "end": "",
-      "location": "Lovejoy High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-9th-grade-boys-vs-sandy-creek-high-school-home-2026-12-08-4-30-pm",
       "name": "Basketball - 9th Grade Boys vs. Sandy Creek High School (Home)",
       "description": "",
@@ -10028,6 +10006,28 @@
       "gradeMin": 9,
       "gradeMax": 9,
       "gradeText": "Grade 9",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-boys-vs-lovejoy-high-school-away-2026-12-08-4-30-pm",
+      "name": "Basketball - Junior Varsity Boys vs. Lovejoy High School (Away)",
+      "description": "",
+      "date": "2026-12-08",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Lovejoy High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
       "category": "Athletics",
       "contact": "",
       "contactEmail": "",
@@ -10143,30 +10143,6 @@
       "gradeMin": 9,
       "gradeMax": 12,
       "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-junior-varsity-girls-ms-and-jv-girl-s-basketball-2026-12-09-",
-      "name": "Basketball - Junior Varsity Girls - MS & JV Girl's Basketball",
-      "description": "",
-      "date": "2026-12-09",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "WN",
-        "MS",
-        "US"
-      ],
-      "gradeMin": 7,
-      "gradeMax": 12,
-      "gradeText": "Grades 7–12",
       "category": "Athletics",
       "contact": "",
       "contactEmail": "",
@@ -10424,20 +10400,22 @@
       "source": "woodward.edu"
     },
     {
-      "id": "basketball-junior-varsity-boys-vs-tri-cities-high-school-hom-2026-12-11-4-30-pm",
-      "name": "Basketball - Junior Varsity Boys vs. Tri-Cities High School (Home)",
+      "id": "basketball-junior-varsity-girls-ms-and-jv-girl-s-basketball-2026-12-11-",
+      "name": "Basketball - Junior Varsity Girls - MS & JV Girl's Basketball",
       "description": "",
       "date": "2026-12-11",
       "dateEnd": "",
-      "start": "4:30 PM",
+      "start": "",
       "end": "",
-      "location": "Champions Gym",
+      "location": "",
       "schools": [
+        "WN",
+        "MS",
         "US"
       ],
-      "gradeMin": 9,
+      "gradeMin": 7,
       "gradeMax": 12,
-      "gradeText": "Grades 9–12",
+      "gradeText": "Grades 7–12",
       "category": "Athletics",
       "contact": "",
       "contactEmail": "",
@@ -10461,6 +10439,28 @@
       "gradeMin": 7,
       "gradeMax": 8,
       "gradeText": "Grades 7–8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-boys-vs-tri-cities-high-school-hom-2026-12-11-4-30-pm",
+      "name": "Basketball - Junior Varsity Boys vs. Tri-Cities High School (Home)",
+      "description": "",
+      "date": "2026-12-11",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Champions Gym",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
       "category": "Athletics",
       "contact": "",
       "contactEmail": "",
