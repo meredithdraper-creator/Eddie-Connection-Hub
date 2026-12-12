@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-11T02:34:05.148Z",
+    "updated": "2026-12-12T02:25:59.666Z",
     "opportunityCount": 288,
-    "eventCount": 26,
+    "eventCount": 19,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-11T02:34:06.405Z",
+    "eventsSyncedAt": "2026-12-12T02:26:00.973Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9991,165 +9991,6 @@
     }
   ],
   "events": [
-    {
-      "id": "swimming-and-diving-middle-school-boys-middle-school-swim-ch-2026-12-11-",
-      "name": "Swimming & Diving - Middle School Boys - Middle School Swim Championships (Away)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "Marist School",
-      "schools": [
-        "WN",
-        "MS"
-      ],
-      "gradeMin": 7,
-      "gradeMax": 8,
-      "gradeText": "Grades 7–8",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "swimming-and-diving-middle-school-girls-middle-school-swim-c-2026-12-11-",
-      "name": "Swimming & Diving - Middle School Girls - Middle School Swim Championships (Away)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "Marist School",
-      "schools": [
-        "WN",
-        "MS"
-      ],
-      "gradeMin": 7,
-      "gradeMax": 8,
-      "gradeText": "Grades 7–8",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-junior-varsity-girls-ms-and-jv-girl-s-basketball-2026-12-11-",
-      "name": "Basketball - Junior Varsity Girls - MS & JV Girl's Basketball",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "WN",
-        "MS",
-        "US"
-      ],
-      "gradeMin": 7,
-      "gradeMax": 12,
-      "gradeText": "Grades 7–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-middle-school-team-gray-girls-vs-landmark-christi-2026-12-11-4-30-pm",
-      "name": "Basketball - Middle School Team Gray Girls vs. Landmark Christian School CANCELLED (Away)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "4:30 PM",
-      "end": "",
-      "location": "Landmark Christian School",
-      "schools": [
-        "WN",
-        "MS"
-      ],
-      "gradeMin": 7,
-      "gradeMax": 8,
-      "gradeText": "Grades 7–8",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-junior-varsity-boys-vs-tri-cities-high-school-hom-2026-12-11-4-30-pm",
-      "name": "Basketball - Junior Varsity Boys vs. Tri-Cities High School (Home)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "4:30 PM",
-      "end": "",
-      "location": "Champions Gym",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-girls-vs-tri-cities-high-school-home-2026-12-11-6-00-pm",
-      "name": "Basketball - Varsity Girls vs. Tri-Cities High School (Home)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "6:00 PM",
-      "end": "",
-      "location": "Paget Gym",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-boys-vs-tri-cities-high-school-home-2026-12-11-7-30-pm",
-      "name": "Basketball - Varsity Boys vs. Tri-Cities High School (Home)",
-      "description": "",
-      "date": "2026-12-11",
-      "dateEnd": "",
-      "start": "7:30 PM",
-      "end": "",
-      "location": "Paget Gym",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
     {
       "id": "swimming-and-diving-middle-school-boys-middle-school-swim-ch-2026-12-12-",
       "name": "Swimming & Diving - Middle School Boys - Middle School Swim Championships (Away)",
