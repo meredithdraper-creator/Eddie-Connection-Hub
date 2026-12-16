@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-16T04:17:42.140Z",
+    "updated": "2026-12-16T19:25:52.043Z",
     "opportunityCount": 288,
-    "eventCount": 19,
+    "eventCount": 18,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-16T04:17:43.349Z",
+    "eventsSyncedAt": "2026-12-16T19:25:53.561Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,32 +9992,6 @@
   ],
   "events": [
     {
-      "id": "riflery-riflery-2026-12-16-",
-      "name": "Riflery - Riflery",
-      "description": "",
-      "date": "2026-12-16",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "PS",
-        "LS",
-        "WN",
-        "MS",
-        "US"
-      ],
-      "gradeMin": -2,
-      "gradeMax": 12,
-      "gradeText": "All grades",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-varsity-girls-vs-mcintosh-high-school-away-2026-12-17-6-00-pm",
       "name": "Basketball - Varsity Girls vs. McIntosh High School (Away)",
       "description": "",
@@ -10092,6 +10066,28 @@
       "start": "",
       "end": "",
       "location": "Marist School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-18-",
+      "name": "Basketball - Varsity Boys - V Boy's Basketball",
+      "description": "",
+      "date": "2026-12-18",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "",
       "schools": [
         "US"
       ],
@@ -10224,28 +10220,6 @@
       "start": "9:00 AM",
       "end": "",
       "location": "Pike County High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-23-",
-      "name": "Basketball - Varsity Boys - V Boy's Basketball",
-      "description": "",
-      "date": "2026-12-23",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
       "schools": [
         "US"
       ],
