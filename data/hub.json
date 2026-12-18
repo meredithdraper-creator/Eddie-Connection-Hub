@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-17T15:46:53.204Z",
+    "updated": "2026-12-18T15:44:32.877Z",
     "opportunityCount": 288,
-    "eventCount": 19,
+    "eventCount": 17,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-17T15:46:54.587Z",
+    "eventsSyncedAt": "2026-12-18T15:44:34.190Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,50 +9992,6 @@
   ],
   "events": [
     {
-      "id": "basketball-varsity-girls-vs-mcintosh-high-school-away-2026-12-17-6-00-pm",
-      "name": "Basketball - Varsity Girls vs. McIntosh High School (Away)",
-      "description": "",
-      "date": "2026-12-17",
-      "dateEnd": "",
-      "start": "6:00 PM",
-      "end": "",
-      "location": "McIntosh High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-boys-vs-mcintosh-high-school-away-2026-12-17-7-30-pm",
-      "name": "Basketball - Varsity Boys vs. McIntosh High School (Away)",
-      "description": "",
-      "date": "2026-12-17",
-      "dateEnd": "",
-      "start": "7:30 PM",
-      "end": "",
-      "location": "McIntosh High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "swimming-and-diving-varsity-boys-mjb-swim-meet-diving-away-2026-12-18-",
       "name": "Swimming & Diving - Varsity Boys - MJB Swim Meet (Diving) (Away)",
       "description": "",
@@ -10172,28 +10128,6 @@
       "source": "woodward.edu"
     },
     {
-      "id": "wrestling-varsity-girls-lady-panther-invitational-away-2026-12-19-9-00-am",
-      "name": "Wrestling - Varsity Girls - Lady Panther Invitational (Away)",
-      "description": "",
-      "date": "2026-12-19",
-      "dateEnd": "",
-      "start": "9:00 AM",
-      "end": "",
-      "location": "Jackson County High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "wrestling-varsity-coal-mountain-classic-away-2026-12-19-9-00-am",
       "name": "Wrestling - Varsity - Coal Mountain Classic (Away)",
       "description": "",
@@ -10224,6 +10158,50 @@
       "start": "9:00 AM",
       "end": "",
       "location": "Pike County High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-varsity-girls-lady-panther-invitational-away-2026-12-19-9-00-am",
+      "name": "Wrestling - Varsity Girls - Lady Panther Invitational (Away)",
+      "description": "",
+      "date": "2026-12-19",
+      "dateEnd": "",
+      "start": "9:00 AM",
+      "end": "",
+      "location": "Jackson County High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-21-",
+      "name": "Basketball - Varsity Boys - V Boy's Basketball",
+      "description": "",
+      "date": "2026-12-21",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "",
       "schools": [
         "US"
       ],
@@ -10378,28 +10356,6 @@
       "start": "1:15 PM",
       "end": "",
       "location": "Holy Innocents' Episcopal School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-31-",
-      "name": "Basketball - Varsity Boys - V Boy's Basketball",
-      "description": "",
-      "date": "2026-12-31",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
       "schools": [
         "US"
       ],
