@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-18T15:44:32.877Z",
+    "updated": "2026-12-19T14:58:07.191Z",
     "opportunityCount": 288,
-    "eventCount": 17,
+    "eventCount": 15,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-18T15:44:34.190Z",
+    "eventsSyncedAt": "2026-12-19T14:58:08.284Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,76 +9992,6 @@
   ],
   "events": [
     {
-      "id": "swimming-and-diving-varsity-boys-mjb-swim-meet-diving-away-2026-12-18-",
-      "name": "Swimming & Diving - Varsity Boys - MJB Swim Meet (Diving) (Away)",
-      "description": "",
-      "date": "2026-12-18",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "Marist School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "swimming-and-diving-varsity-girls-mjb-swim-meet-diving-away-2026-12-18-",
-      "name": "Swimming & Diving - Varsity Girls - MJB Swim Meet (Diving) (Away)",
-      "description": "",
-      "date": "2026-12-18",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "Marist School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "riflery-riflery-2026-12-18-",
-      "name": "Riflery - Riflery",
-      "description": "",
-      "date": "2026-12-18",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "PS",
-        "LS",
-        "WN",
-        "MS",
-        "US"
-      ],
-      "gradeMin": -2,
-      "gradeMax": 12,
-      "gradeText": "All grades",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-varsity-girls-vs-carrollton-high-school-home-2026-12-19-",
       "name": "Basketball - Varsity Girls vs. Carrollton High School (Home)",
       "description": "",
@@ -10180,28 +10110,6 @@
       "start": "9:00 AM",
       "end": "",
       "location": "Jackson County High School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-21-",
-      "name": "Basketball - Varsity Boys - V Boy's Basketball",
-      "description": "",
-      "date": "2026-12-21",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
       "schools": [
         "US"
       ],
@@ -10356,6 +10264,50 @@
       "start": "1:15 PM",
       "end": "",
       "location": "Holy Innocents' Episcopal School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-31-",
+      "name": "Basketball - Varsity Boys - V Boy's Basketball",
+      "description": "",
+      "date": "2026-12-31",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-girls-vs-mceachern-high-school-away-2027-01-02-1-30-pm",
+      "name": "Basketball - Varsity Girls vs. McEachern High School (Away)",
+      "description": "",
+      "date": "2027-01-02",
+      "dateEnd": "",
+      "start": "1:30 PM",
+      "end": "",
+      "location": "LakePoint Sports",
       "schools": [
         "US"
       ],
