@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-23T16:34:36.198Z",
+    "updated": "2026-12-24T16:27:01.002Z",
     "opportunityCount": 288,
-    "eventCount": 17,
+    "eventCount": 21,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-23T16:34:37.687Z",
+    "eventsSyncedAt": "2026-12-24T16:27:02.171Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -10354,6 +10354,98 @@
       "start": "8:00 PM",
       "end": "",
       "location": "Blessed Trinity Catholic High School",
+      "schools": [
+        "MS"
+      ],
+      "gradeMin": 8,
+      "gradeMax": 8,
+      "gradeText": "Grade 8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "riflery-vs-creekside-high-school-home-2027-01-07-4-00-pm",
+      "name": "Riflery vs. Creekside High School (Home)",
+      "description": "",
+      "date": "2027-01-07",
+      "dateEnd": "",
+      "start": "4:00 PM",
+      "end": "",
+      "location": "Rifle Range",
+      "schools": [
+        "PS",
+        "LS",
+        "WN",
+        "MS",
+        "US"
+      ],
+      "gradeMin": -2,
+      "gradeMax": 12,
+      "gradeText": "All grades",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-girls-vs-the-westminster-schools-h-2027-01-07-5-00-pm",
+      "name": "Basketball - Junior Varsity Girls vs. The Westminster Schools (Home)",
+      "description": "",
+      "date": "2027-01-07",
+      "dateEnd": "",
+      "start": "5:00 PM",
+      "end": "",
+      "location": "Champions Gym",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-varsity-decatur-duals-away-2027-01-07-6-30-pm",
+      "name": "Wrestling - Varsity - Decatur Duals (Away)",
+      "description": "",
+      "date": "2027-01-07",
+      "dateEnd": "",
+      "start": "6:30 PM",
+      "end": "",
+      "location": "Decatur High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-8th-grade-boys-vs-bethel-christian-school-home-2027-01-07-7-30-pm",
+      "name": "Basketball - 8th Grade Boys vs. Bethel Christian School (Home)",
+      "description": "",
+      "date": "2027-01-07",
+      "dateEnd": "",
+      "start": "7:30 PM",
+      "end": "",
+      "location": "Champions Gym",
       "schools": [
         "MS"
       ],
