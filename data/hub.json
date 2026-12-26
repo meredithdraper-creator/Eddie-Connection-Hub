@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-25T16:31:53.757Z",
+    "updated": "2026-12-26T15:40:21.461Z",
     "opportunityCount": 288,
-    "eventCount": 23,
+    "eventCount": 31,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-25T16:31:54.846Z",
+    "eventsSyncedAt": "2026-12-26T15:40:22.666Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -10490,6 +10490,184 @@
       "start": "6:00 PM",
       "end": "",
       "location": "Paget Gym",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-8th-grade-boys-away-2027-01-09-",
+      "name": "Basketball - 8th Grade Boys (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "Landmark Christian School",
+      "schools": [
+        "MS"
+      ],
+      "gradeMin": 8,
+      "gradeMax": 8,
+      "gradeText": "Grade 8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-middle-school-team-gray-girls-vs-the-mount-vernon-2027-01-09-11-00-am",
+      "name": "Basketball - Middle School Team Gray Girls vs. The Mount Vernon School (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "11:00 AM",
+      "end": "",
+      "location": "The Mount Vernon School",
+      "schools": [
+        "WN",
+        "MS"
+      ],
+      "gradeMin": 7,
+      "gradeMax": 8,
+      "gradeText": "Grades 7–8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-boys-vs-greater-atlanta-christian--2027-01-09-11-30-am",
+      "name": "Basketball - Junior Varsity Boys vs. Greater Atlanta Christian School (Home)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "11:30 AM",
+      "end": "",
+      "location": "Paget Gym",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-middle-school-team-red-girls-vs-the-mount-vernon--2027-01-09-12-00-pm",
+      "name": "Basketball - Middle School Team Red Girls vs. The Mount Vernon School (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "12:00 PM",
+      "end": "",
+      "location": "The Mount Vernon School",
+      "schools": [
+        "WN",
+        "MS"
+      ],
+      "gradeMin": 7,
+      "gradeMax": 8,
+      "gradeText": "Grades 7–8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "swimming-and-diving-varsity-boys-tallulah-falls-swim-meet-aw-2027-01-09-8-00-am",
+      "name": "Swimming & Diving - Varsity Boys - Tallulah Falls Swim Meet (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "8:00 AM",
+      "end": "",
+      "location": "Tallulah Falls High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "swimming-and-diving-varsity-girls-tallulah-falls-swim-meet-a-2027-01-09-8-00-am",
+      "name": "Swimming & Diving - Varsity Girls - Tallulah Falls Swim Meet (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "8:00 AM",
+      "end": "",
+      "location": "Tallulah Falls High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-varsity-area-dual-tournament-away-2027-01-09-9-00-am",
+      "name": "Wrestling - Varsity - Area Dual Tournament (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "9:00 AM",
+      "end": "",
+      "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-junior-varsity-area-duals-away-2027-01-09-9-00-am",
+      "name": "Wrestling - Junior Varsity - Area Duals (Away)",
+      "description": "",
+      "date": "2027-01-09",
+      "dateEnd": "",
+      "start": "9:00 AM",
+      "end": "",
+      "location": "Morrow High School",
       "schools": [
         "US"
       ],
