@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-28T19:59:13.132Z",
+    "updated": "2026-12-29T17:12:45.148Z",
     "opportunityCount": 288,
-    "eventCount": 31,
+    "eventCount": 34,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-28T19:59:14.368Z",
+    "eventsSyncedAt": "2026-12-29T17:12:46.638Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,50 +9992,6 @@
   ],
   "events": [
     {
-      "id": "basketball-varsity-boys-arby-s-classic-away-2026-12-28-",
-      "name": "Basketball - Varsity Boys - Arby's Classic (Away)",
-      "description": "",
-      "date": "2026-12-28",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "wrestling-varsity-girls-cliff-keen-invitational-away-2026-12-28-2-00-pm",
-      "name": "Wrestling - Varsity Girls - Cliff Keen Invitational (Away)",
-      "description": "",
-      "date": "2026-12-28",
-      "dateEnd": "",
-      "start": "2:00 PM",
-      "end": "",
-      "location": "Akins Ford Arena at the Classic Center",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-varsity-boys-arby-s-classic-away-2026-12-29-",
       "name": "Basketball - Varsity Boys - Arby's Classic (Away)",
       "description": "",
@@ -10668,6 +10624,116 @@
       "start": "9:00 AM",
       "end": "",
       "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-boys-vs-newnan-high-school-away-2027-01-12-4-30-pm",
+      "name": "Basketball - Junior Varsity Boys vs. Newnan High School (Away)",
+      "description": "",
+      "date": "2027-01-12",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Newnan High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-girls-vs-newnan-high-school-away-2027-01-12-4-30-pm",
+      "name": "Basketball - Junior Varsity Girls vs. Newnan High School (Away)",
+      "description": "",
+      "date": "2027-01-12",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Newnan High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-9th-grade-boys-vs-newnan-high-school-away-2027-01-12-6-00-pm",
+      "name": "Basketball - 9th Grade Boys vs. Newnan High School (Away)",
+      "description": "",
+      "date": "2027-01-12",
+      "dateEnd": "",
+      "start": "6:00 PM",
+      "end": "",
+      "location": "Newnan High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 9,
+      "gradeText": "Grade 9",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-girls-vs-newnan-high-school-away-2027-01-12-6-00-pm",
+      "name": "Basketball - Varsity Girls vs. Newnan High School (Away)",
+      "description": "",
+      "date": "2027-01-12",
+      "dateEnd": "",
+      "start": "6:00 PM",
+      "end": "",
+      "location": "Newnan High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-boys-vs-newnan-high-school-away-2027-01-12-7-30-pm",
+      "name": "Basketball - Varsity Boys vs. Newnan High School (Away)",
+      "description": "",
+      "date": "2027-01-12",
+      "dateEnd": "",
+      "start": "7:30 PM",
+      "end": "",
+      "location": "Newnan High School",
       "schools": [
         "US"
       ],
