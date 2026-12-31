@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-30T20:18:51.644Z",
+    "updated": "2026-12-31T17:09:04.057Z",
     "opportunityCount": 288,
-    "eventCount": 38,
+    "eventCount": 42,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-30T20:18:52.734Z",
+    "eventsSyncedAt": "2026-12-31T17:09:05.494Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,50 +9992,6 @@
   ],
   "events": [
     {
-      "id": "basketball-varsity-boys-arby-s-classic-away-2026-12-30-",
-      "name": "Basketball - Varsity Boys - Arby's Classic (Away)",
-      "description": "",
-      "date": "2026-12-30",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
-      "id": "wrestling-varsity-prep-slam-away-2026-12-30-1-15-pm",
-      "name": "Wrestling - Varsity - Prep Slam (Away)",
-      "description": "",
-      "date": "2026-12-30",
-      "dateEnd": "",
-      "start": "1:15 PM",
-      "end": "",
-      "location": "Holy Innocents' Episcopal School",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-31-",
       "name": "Basketball - Varsity Boys - V Boy's Basketball",
       "description": "",
@@ -10528,8 +10484,8 @@
       "source": "woodward.edu"
     },
     {
-      "id": "wrestling-varsity-area-dual-tournament-away-2027-01-09-9-00-am",
-      "name": "Wrestling - Varsity - Area Dual Tournament (Away)",
+      "id": "wrestling-junior-varsity-area-duals-away-2027-01-09-9-00-am",
+      "name": "Wrestling - Junior Varsity - Area Duals (Away)",
       "description": "",
       "date": "2027-01-09",
       "dateEnd": "",
@@ -10550,8 +10506,8 @@
       "source": "woodward.edu"
     },
     {
-      "id": "wrestling-junior-varsity-area-duals-away-2027-01-09-9-00-am",
-      "name": "Wrestling - Junior Varsity - Area Duals (Away)",
+      "id": "wrestling-varsity-area-dual-tournament-away-2027-01-09-9-00-am",
+      "name": "Wrestling - Varsity - Area Dual Tournament (Away)",
       "description": "",
       "date": "2027-01-09",
       "dateEnd": "",
@@ -10708,8 +10664,8 @@
       "source": "woodward.edu"
     },
     {
-      "id": "wrestling-junior-varsity-vs-benjamin-banneker-high-school-ho-2027-01-13-5-30-pm",
-      "name": "Wrestling - Junior Varsity vs. Benjamin Banneker High School (Home)",
+      "id": "wrestling-varsity-vs-benjamin-banneker-high-school-home-2027-01-13-5-30-pm",
+      "name": "Wrestling - Varsity vs. Benjamin Banneker High School (Home)",
       "description": "",
       "date": "2027-01-13",
       "dateEnd": "",
@@ -10730,8 +10686,8 @@
       "source": "woodward.edu"
     },
     {
-      "id": "wrestling-varsity-vs-benjamin-banneker-high-school-home-2027-01-13-5-30-pm",
-      "name": "Wrestling - Varsity vs. Benjamin Banneker High School (Home)",
+      "id": "wrestling-junior-varsity-vs-benjamin-banneker-high-school-ho-2027-01-13-5-30-pm",
+      "name": "Wrestling - Junior Varsity vs. Benjamin Banneker High School (Home)",
       "description": "",
       "date": "2027-01-13",
       "dateEnd": "",
@@ -10835,6 +10791,138 @@
       "gradeMin": 8,
       "gradeMax": 8,
       "gradeText": "Grade 8",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "swimming-and-diving-varsity-boys-vs-the-paideia-school-home-2027-01-14-4-30-pm",
+      "name": "Swimming & Diving - Varsity Boys vs. The Paideia School (Home)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Kennedy Natatorium",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "swimming-and-diving-varsity-girls-vs-the-paideia-school-home-2027-01-14-4-30-pm",
+      "name": "Swimming & Diving - Varsity Girls vs. The Paideia School (Home)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Kennedy Natatorium",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-boys-vs-morrow-high-school-away-2027-01-14-4-30-pm",
+      "name": "Basketball - Junior Varsity Boys vs. Morrow High School (Away)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "4:30 PM",
+      "end": "",
+      "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-girls-vs-morrow-high-school-away-2027-01-14-6-00-pm",
+      "name": "Basketball - Varsity Girls vs. Morrow High School (Away)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "6:00 PM",
+      "end": "",
+      "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-9th-grade-boys-vs-the-westminster-schools-away-2027-01-14-6-00-pm",
+      "name": "Basketball - 9th Grade Boys vs. The Westminster Schools (Away)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "6:00 PM",
+      "end": "",
+      "location": "The Westminster Schools",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 9,
+      "gradeText": "Grade 9",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-varsity-boys-vs-morrow-high-school-away-2027-01-14-7-30-pm",
+      "name": "Basketball - Varsity Boys vs. Morrow High School (Away)",
+      "description": "",
+      "date": "2027-01-14",
+      "dateEnd": "",
+      "start": "7:30 PM",
+      "end": "",
+      "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
       "category": "Athletics",
       "contact": "",
       "contactEmail": "",
