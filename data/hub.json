@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-31T17:09:04.057Z",
+    "updated": "2027-01-01T17:20:57.218Z",
     "opportunityCount": 288,
-    "eventCount": 42,
+    "eventCount": 45,
     "divisions": {
       "PS": {
         "label": "Primary School",
@@ -31,7 +31,7 @@
       }
     },
     "safetyNote": "Please talk with a trusted adult, your school counselor, or call or text 988 (Suicide & Crisis Lifeline) any time.",
-    "eventsSyncedAt": "2026-12-31T17:09:05.494Z",
+    "eventsSyncedAt": "2027-01-01T17:20:58.242Z",
     "eventsFromFeed": true
   },
   "items": [
@@ -9992,28 +9992,6 @@
   ],
   "events": [
     {
-      "id": "basketball-varsity-boys-v-boy-s-basketball-2026-12-31-",
-      "name": "Basketball - Varsity Boys - V Boy's Basketball",
-      "description": "",
-      "date": "2026-12-31",
-      "dateEnd": "",
-      "start": "",
-      "end": "",
-      "location": "",
-      "schools": [
-        "US"
-      ],
-      "gradeMin": 9,
-      "gradeMax": 12,
-      "gradeText": "Grades 9–12",
-      "category": "Athletics",
-      "contact": "",
-      "contactEmail": "",
-      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
-      "costText": "",
-      "source": "woodward.edu"
-    },
-    {
       "id": "basketball-varsity-girls-vs-mceachern-high-school-away-2027-01-02-1-30-pm",
       "name": "Basketball - Varsity Girls vs. McEachern High School (Away)",
       "description": "",
@@ -10917,6 +10895,94 @@
       "start": "7:30 PM",
       "end": "",
       "location": "Morrow High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-junior-varsity-aaaaaa-state-duals-away-2027-01-15-",
+      "name": "Wrestling - Junior Varsity - AAAAAA State Duals (Away)",
+      "description": "",
+      "date": "2027-01-15",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "Brunswick High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-varsity-girls-girls-state-duals-prelims-away-2027-01-15-",
+      "name": "Wrestling - Varsity Girls - Girls State Duals - Prelims (Away)",
+      "description": "",
+      "date": "2027-01-15",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "wrestling-varsity-aaaaaa-state-duals-away-2027-01-15-",
+      "name": "Wrestling - Varsity - AAAAAA State Duals (Away)",
+      "description": "",
+      "date": "2027-01-15",
+      "dateEnd": "",
+      "start": "",
+      "end": "",
+      "location": "Brunswick High School",
+      "schools": [
+        "US"
+      ],
+      "gradeMin": 9,
+      "gradeMax": 12,
+      "gradeText": "Grades 9–12",
+      "category": "Athletics",
+      "contact": "",
+      "contactEmail": "",
+      "link": "https://www.woodward.edu/beyond-the-classroom/athletics/athletics-calendar",
+      "costText": "",
+      "source": "woodward.edu"
+    },
+    {
+      "id": "basketball-junior-varsity-girls-vs-eagle-s-landing-christian-2027-01-15-5-00-pm",
+      "name": "Basketball - Junior Varsity Girls vs. Eagle's Landing Christian Academy (Home)",
+      "description": "",
+      "date": "2027-01-15",
+      "dateEnd": "",
+      "start": "5:00 PM",
+      "end": "",
+      "location": "Champions Gym",
       "schools": [
         "US"
       ],
